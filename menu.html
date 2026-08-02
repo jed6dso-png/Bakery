@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Golden Crust Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Golden Crust</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container reveal">
+            <h1>Our Menu</h1>
+            <p class="section-subtitle">Freshly baked from our oven to your hands.</p>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section class="section-padding">
+        <div class="container">
+            
+            <!-- Filters -->
+            <div class="menu-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="bread">Bread</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="cookies">Cookies</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" style="margin-top: 3rem;">
+                
+                <!-- Product 1 -->
+                <div class="product-card reveal" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f40ce88cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Croissant">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Classic Croissant</h3>
+                        <p class="product-desc">Flaky layers of buttery goodness, baked fresh every morning.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$4.50</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Rich Chocolate Cake</h3>
+                        <p class="product-desc">Decadent triple-layer chocolate cake with dark chocolate ganache.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$35.00</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" data-category="bread">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1589367920969-158eb6a256bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sourdough Bread">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Sourdough</h3>
+                        <p class="product-desc">Naturally leavened loaf with a crispy crust and chewy interior.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$8.00</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509365465994-3e811c7fa82a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cinnamon Roll">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Cinnamon Roll</h3>
+                        <p class="product-desc">Warm, gooey cinnamon roll topped with cream cheese frosting.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$5.50</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal" data-category="pastries">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Blueberry Muffin">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Blueberry Muffin</h3>
+                        <p class="product-desc">Soft, moist muffin bursting with fresh local blueberries.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$4.00</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal" data-category="cookies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chocolate Chip Cookies">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chocolate Chip Cookie</h3>
+                        <p class="product-desc">Classic soft-baked cookie with chunks of premium dark chocolate.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$3.50</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card reveal" data-category="coffee">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Artisan Latte">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Latte</h3>
+                        <p class="product-desc">Smooth espresso blended with steamed milk and beautiful latte art.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$5.00</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card reveal" data-category="bread">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Baguette">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">French Baguette</h3>
+                        <p class="product-desc">Traditional long loaf with a crackly crust and airy crumb.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$4.50</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card reveal" data-category="cakes">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fruit Tart">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Seasonal Fruit Tart</h3>
+                        <p class="product-desc">Buttery pastry shell filled with vanilla custard and fresh seasonal fruit.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$6.50</span>
+                            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;" onclick="alert('Item added to cart!')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Golden Crust</a>
+                    <p class="footer-desc">Crafting premium artisanal bread and delicate pastries daily. Experience the perfect harmony of tradition, quality, and passion.</p>
+                    <div class="social-links">
+                        <a href="#">Fb</a>
+                        <a href="#">Ig</a>
+                        <a href="#">Tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="menu.html">Menu & Order</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links" style="color: rgba(248, 242, 235, 0.7);">
+                        <li style="display:flex; justify-content:space-between;"><span>Mon - Fri:</span> <span>7am - 6pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Saturday:</span> <span>8am - 5pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Sunday:</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>📍 123 Artisan Ave, Bakery District, NY</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ hello@goldencrust.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Golden Crust Bakery. All rights reserved. Designed for Git Assignment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
