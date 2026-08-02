@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crust Bakery - Freshly Baked Happiness</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Golden Crust</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Floating Elements -->
+        <svg class="floating-element float-1" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="1.5"><path d="M12 2L15 8L22 9L17 14L18.5 21L12 17.5L5.5 21L7 14L2 9L9 8L12 2Z"/></svg>
+        <svg class="floating-element float-2" viewBox="0 0 24 24" fill="none" stroke="var(--secondary-color)" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 6V12L16 14"/></svg>
+        <svg class="floating-element float-3" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <h1>Freshly Baked<br>Happiness<br>Every Day.</h1>
+                <p>Experience the authentic taste of artisanal baking. Our master bakers craft premium pastries and sourdough bread using only the finest organic ingredients.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+                    <a href="about.html" class="btn btn-secondary">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-image-container reveal">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Fresh artisan sourdough bread">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Our Signature Delights</h2>
+            <p class="section-subtitle text-center reveal">Handcrafted every morning with passion and precision.</p>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f40ce88cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Croissant">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">French Butter Croissant</h3>
+                        <p class="product-desc">Flaky, golden, and rich with authentic French butter. A classic morning favorite.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$4.50</span>
+                            <a href="menu.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card reveal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Decadent Chocolate Cake</h3>
+                        <p class="product-desc">Rich dark chocolate ganache layered with moist cocoa sponge.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$35.00</span>
+                            <a href="menu.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card reveal">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1589367920969-158eb6a256bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sourdough Bread">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Sourdough</h3>
+                        <p class="product-desc">Naturally leavened with a perfect crispy crust and chewy center.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$8.00</span>
+                            <a href="menu.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">The Golden Standard</h2>
+            <p class="section-subtitle text-center reveal">What makes our bakery a local favorite</p>
+            
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We source only the finest, organic local ingredients for all our baked goods.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">👐</div>
+                    <h3>Handmade Daily</h3>
+                    <p>Every single pastry and loaf is crafted by hand every morning before dawn.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Premium Quality</h3>
+                    <p>Our master bakers ensure every item meets luxury standard aesthetics and taste.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get warm, fresh pastries delivered straight to your door within 45 minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bakery Story -->
+    <section class="section-padding">
+        <div class="container split-section">
+            <div class="split-image reveal">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Baker working on dough">
+            </div>
+            <div class="split-content reveal">
+                <h2>Baking With Passion<br>Since 2010</h2>
+                <p>Golden Crust Bakery began with a simple philosophy: never compromise on quality. Our founder set out to bring traditional European baking techniques to our community.</p>
+                <p>Today, we continue to honor those time-tested methods, utilizing natural fermentation, hand-shaping, and stone deck baking to bring you unparalleled flavor and texture in every bite.</p>
+                <a href="about.html" class="btn btn-secondary" style="margin-top: 1rem;">Read Our Full Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">A Feast For The Eyes</h2>
+            <p class="section-subtitle text-center reveal">Follow us on Instagram @GoldenCrustBakery</p>
+            
+            <div class="gallery-grid reveal">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1612203985729-70726954388c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gallery 1"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 2"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1587241321921-91a834d6d191?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 3"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Gallery 4"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 5"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <h2 class="section-title text-center reveal">What Our Guests Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Absolutely the best sourdough I have ever had. The crust is perfectly crispy and the inside is incredibly soft. A must-visit!"</p>
+                    <div class="customer-info">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="customer-img">
+                        <div>
+                            <strong>Sarah Jenkins</strong>
+                            <p style="font-size: 0.85rem; color: var(--secondary-color);">Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Their chocolate cake was the highlight of our anniversary. The interior design of the shop is also stunning. Love Golden Crust!"</p>
+                    <div class="customer-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="customer-img">
+                        <div>
+                            <strong>Michael T.</strong>
+                            <p style="font-size: 0.85rem; color: var(--secondary-color);">Local Resident</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container reveal">
+            <div class="newsletter-box">
+                <h2>Join Our Bakery Family</h2>
+                <p>Subscribe to get exclusive offers, baking tips, and updates on our seasonal specials.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Golden Crust</a>
+                    <p class="footer-desc">Crafting premium artisanal bread and delicate pastries daily. Experience the perfect harmony of tradition, quality, and passion.</p>
+                    <div class="social-links">
+                        <a href="#">Fb</a>
+                        <a href="#">Ig</a>
+                        <a href="#">Tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="menu.html">Menu & Order</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links" style="color: rgba(248, 242, 235, 0.7);">
+                        <li style="display:flex; justify-content:space-between;"><span>Mon - Fri:</span> <span>7am - 6pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Saturday:</span> <span>8am - 5pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Sunday:</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>📍 123 Artisan Ave, Bakery District, NY</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ hello@goldencrust.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Golden Crust Bakery. All rights reserved. Designed for Git Assignment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

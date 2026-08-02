@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Golden Crust Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Golden Crust</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container reveal">
+            <h1>Get In Touch</h1>
+            <p class="section-subtitle">We would love to hear from you. For catering, large orders, or general inquiries.</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="section-padding">
+        <div class="container contact-container">
+            
+            <!-- Contact Form -->
+            <div class="contact-form reveal">
+                <h2 style="margin-bottom: 2rem; font-size: 2.2rem;">Send us a message</h2>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Catering Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-card reveal">
+                <div>
+                    <h2 style="color: var(--white); margin-bottom: 1.5rem; font-size: 2.2rem;">Visit Our Bakery</h2>
+                    <p style="color: var(--beige-color); margin-bottom: 2rem;">Experience the aroma of fresh baking as soon as you walk in.</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Location</h4>
+                    <p>123 Artisan Ave, Bakery District, NY 10001</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Contact</h4>
+                    <p>hello@goldencrust.com<br>+1 (555) 123-4567</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Business Hours</h4>
+                    <p>Monday - Friday: 7:00 AM - 6:00 PM<br>Saturday: 8:00 AM - 5:00 PM<br>Sunday: Closed for resting</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container reveal">
+            <div style="border-radius: var(--border-radius-lg); overflow: hidden; height: 400px; box-shadow: var(--shadow-soft);">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.6175482315715!2d-73.98785318459418!3d40.74844047932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1684351659930!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Frequently Asked Questions</h2>
+            
+            <div class="faq-section reveal" style="margin-top: 3rem;">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you offer gluten-free options? <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we have a dedicated selection of gluten-free pastries and breads. However, please note that they are prepared in a facility that also processes wheat.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Can I place a custom order for a cake? <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We require a minimum of 72 hours notice for custom cakes. Please fill out the contact form above with your requirements.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you deliver? <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We currently offer local delivery within a 5-mile radius for orders over $50. You can also find us on major food delivery apps for smaller orders.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        When does the fresh bread come out? <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our bread is baked in shifts. The first batch comes out at 7:00 AM, and our famous sourdough has a second bake at 11:30 AM.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">Golden Crust</a>
+                    <p class="footer-desc">Crafting premium artisanal bread and delicate pastries daily. Experience the perfect harmony of tradition, quality, and passion.</p>
+                    <div class="social-links">
+                        <a href="#">Fb</a>
+                        <a href="#">Ig</a>
+                        <a href="#">Tw</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="menu.html">Menu & Order</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links" style="color: rgba(248, 242, 235, 0.7);">
+                        <li style="display:flex; justify-content:space-between;"><span>Mon - Fri:</span> <span>7am - 6pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Saturday:</span> <span>8am - 5pm</span></li>
+                        <li style="display:flex; justify-content:space-between;"><span>Sunday:</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>📍 123 Artisan Ave, Bakery District, NY</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ hello@goldencrust.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Golden Crust Bakery. All rights reserved. Designed for Git Assignment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
